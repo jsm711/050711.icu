@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="蒋世铭 - 机械工程师个人简历，专注于工业自动化、PLC运动控制与数字孪生技术领域">
+  <meta name="keywords" content="机械工程师,工业机器人,PLC编程,数字孪生,SolidWorks,UGNX">
+  <title>蒋世铭 - 个人简历</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader" class="loader">
+  <div class="loader-bar"></div>
+  <div class="loader-text">加载中...</div>
+</div>
+
+<div id="top-nav" class="top-nav">
+  <div class="mobile-menu-header">
+    <span class="mobile-menu-title">导航菜单</span>
+    <button class="mobile-menu-close" onclick="toggleMobileMenu()">✕</button>
+  </div>
+  <div class="top-nav-content">
+    <div class="nav-item" onclick="scrollToSection('education')">教育背景</div>
+    <div class="nav-item" onclick="scrollToSection('awards')">荣誉奖励</div>
+    <div class="nav-item" onclick="scrollToSection('experience')">工作经历</div>
+    <div class="nav-item" onclick="scrollToSection('projects')">项目经历</div>
+    <div class="nav-item" onclick="scrollToSection('skills')">技能特长</div>
+    <div class="nav-item" onclick="scrollToSection('hobbies')">兴趣爱好</div>
+  </div>
+</div>
+
+<div class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<div class="resume-container">
+  <div class="sidebar">
+    <div class="avatar-wrapper">
+      <img src="photo.jpeg" alt="证件照" class="avatar" onerror="this.style.display='none'">
+    </div>
+    
+    <div class="name-section">
+      <h1 class="name">蒋世铭</h1>
+      <p class="title">机械工程师</p>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">个人信息</h3>
+      <div class="info-list">
+        <div class="info-item"><span class="info-label">出生：</span><span class="info-value">2005年7月</span></div>
+        <div class="info-item"><span class="info-label">性别：</span><span class="info-value">男</span></div>
+        <div class="info-item"><span class="info-label">现居：</span><span class="info-value">重庆市永川区</span></div>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">联系方式</h3>
+      <div class="info-list">
+        <div class="info-item"><span class="info-label">电话：</span><span class="info-value"><a href="tel:13896714980" class="contact-link">13896714980</a></span></div>
+        <div class="info-item"><span class="info-label">邮箱：</span><span class="info-value"><a href="mailto:2305639833@qq.com" class="contact-link">2305639833@qq.com</a></span></div>
+        <div class="info-item"><span class="info-label">院校：</span><span class="info-value">重庆城市职业学院</span></div>
+        <div class="info-item"><span class="info-label">专业：</span><span class="info-value">工业机器人技术</span></div>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">求职意向</h3>
+      <div class="info-list">
+        <div class="info-item"><span class="info-label">求职意向：</span><span class="info-value">机械工程师</span></div>
+        <div class="info-item"><span class="info-label">求职城市：</span><span class="info-value">重庆</span></div>
+        <div class="info-item"><span class="info-label">期望薪资：</span><span class="info-value">5000+</span></div>
+        <div class="info-item"><span class="info-label">到岗时间：</span><span class="info-value">2027年1月</span></div>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">自我评价</h3>
+      <div class="summary-text">
+        具备较强的学习能力和动手能力，工作认真负责，能快速适应新环境。在校期间积极参与各类技能竞赛，斩获国家级、市级多项大奖，具备扎实的专业功底。良好的团队协作能力和抗压能力，热爱机械与自动化行业。
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">个人微信</h3>
+      <div class="qr-code">
+        <img src="个人微信.png" alt="微信二维码" class="qr-img" id="qr-image">
+      </div>
+    </div>
+  </div>
+
+  <div class="main-content">
+    <div class="content-section" id="education">
+      <div class="section-header">
+        <h2 class="section-title">教育背景</h2>
+      </div>
+      <div class="section-body">
+        <div class="edu-item">
+          <div class="edu-header">
+            <span class="edu-school">重庆城市职业学院</span>
+            <span class="edu-major">工业机器人技术</span>
+            <span class="edu-date">2024.09 — 2027.06</span>
+          </div>
+          <div class="edu-detail">
+            <strong>主修课程：</strong>机械制图与CAD、PLC编程与应用、工业机器人操作与编程、SolidWorks三维建模、数字孪生技术、电气控制技术等。<br><br>
+            <strong>在校荣誉：</strong>获国家励志奖学金等多项荣誉，详见荣誉奖励板块。
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-section" id="awards">
+      <div class="section-header">
+        <h2 class="section-title">荣誉奖励</h2>
+      </div>
+      <div class="section-body">
+        <div class="award-list">
+          <div class="award-item" data-image="奖状/国二.jpg"><span class="award-dot">&#9670;</span><span class="award-text">全国行业职业技能竞赛 · 电气设备安装工（数字孪生方向）全国总决赛 <span class="tag">【全国二等奖】</span></span><span class="view-icon">👆点击查看奖状</span></div>
+          <div class="award-item" data-image="奖状/个人国优.jpg"><span class="award-dot">&#9670;</span><span class="award-text">全国机械行业技能竞赛 · 数字孪生应用技术员个人/团体赛 <span class="tag">【全国个人优秀奖/团体优秀奖】</span></span><span class="view-icon">👆点击查看奖状</span></div>
+          <div class="award-item" data-image="奖状/市三.png"><span class="award-dot">&#9670;</span><span class="award-text">第十九届CIMC西门子杯中国智能制造挑战赛（离散行业运动控制-高职组） <span class="tag">【全国三等奖】</span></span><span class="view-icon">👆点击查看奖状</span></div>
+          <div class="award-item" data-image="奖状/市一.jpg"><span class="award-dot">&#9670;</span><span class="award-text">重庆市职业技能竞赛 · TRIZ创新方法赛项 <span class="tag">【市级一等奖】</span></span><span class="view-icon">👆点击查看奖状</span></div>
+          <div class="award-item" data-image="奖状/市二.jpg"><span class="award-dot">&#9670;</span><span class="award-text">第18届全国三维数字化创新设计大赛重庆赛区（工业协作机器人及数字孪生专项） <span class="tag">【市级二等奖】</span></span><span class="view-icon">👆点击查看奖状</span></div>
+          <div class="award-item" data-image="奖状/扫描全能王 2026-03-08 22.01_1.jpg"><span class="award-dot">&#9670;</span><span class="award-text">2024-2025学年国家励志奖学金 <span class="tag">【国家级奖学金】</span></span><span class="view-icon">👆点击查看奖状</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-section" id="experience">
+      <div class="section-header">
+        <h2 class="section-title">工作经历</h2>
+      </div>
+      <div class="section-body">
+        <div class="exp-item">
+          <div class="exp-header">
+            <span class="exp-company">苏州福莱盈电子有限公司</span>
+            <span class="exp-position">质检员</span>
+            <span class="exp-date">2024.03 — 2024.06</span>
+          </div>
+          <div class="exp-desc">负责电子产品外观及尺寸质量检验，确保产品符合出厂标准。</div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-header">
+            <span class="exp-company">重庆翊宝智慧电子装置有限公司</span>
+            <span class="exp-position">操作员</span>
+            <span class="exp-date">2024.06 — 2024.09</span>
+          </div>
+          <div class="exp-desc">按工艺标准完成电子产品组装与包装，保障生产进度与良品率。</div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-header">
+            <span class="exp-company">重庆市罗飞技能大师工作室</span>
+            <span class="exp-position">学徒</span>
+            <span class="exp-date">2024.09 — 至今</span>
+          </div>
+          <div class="exp-desc">在重庆市罗飞技能大师工作室担任学徒，跟随罗飞大师系统学习智能制造与自动化技术，参与多项国家级技能竞赛的备赛与实战训练，通过项目实践积累了扎实的工程经验与团队协作能力。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-section" id="projects">
+      <div class="section-header">
+        <h2 class="section-title">项目经历</h2>
+      </div>
+      <div class="section-body">
+        <div class="proj-item">
+          <div class="proj-header">
+            <span class="proj-title">职业院校技能大赛 — 整机机械结构独立设计</span>
+            <span class="proj-tag">独立完成核心设计</span>
+          </div>
+          <div class="proj-date">2025年 — 2026年</div>
+          <div class="proj-desc">独立完成参赛设备完整机械结构设计：含机械传动系统整体布局、关键零部件选型计算与结构优化、整机装配工艺输出与公差配合校核。熟练运用SolidWorks进行全参数化三维建模与工程图输出，完成运动仿真校核与干涉检查。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-section" id="skills">
+      <div class="section-header">
+        <h2 class="section-title">技能特长</h2>
+      </div>
+      <div class="section-body">
+        <div class="skill-section">
+          <h4 class="skill-title">专业技能</h4>
+          <p class="skill-desc">熟练使用SolidWorks、UG/NX进行三维建模、参数化设计、工程图输出、运动仿真与干涉检查；掌握PLC编程（西门子TIA Portal LAD语言、三菱GX Works），熟悉离散行业运动控制、变频器与伺服驱动调试；具备数字孪生技术（NX MCD）虚拟调试与系统搭建能力；熟悉工业机器人（ABB/发那科）基础操作与离线编程；掌握嵌入式开发（ESP32/Arduino）；能独立识读电气原理图，熟悉气动系统与传感器技术。</p>
+        </div>
+        <div class="skill-section">
+          <h4 class="skill-title">职业资格证书</h4>
+          <p class="skill-desc">电工证</p>
+        </div>
+        <div class="skill-section">
+          <h4 class="skill-title">语言与办公能力</h4>
+          <p class="skill-desc">熟练掌握Office办公软件，能独立完成PPT制作、数据分析与图表绘制。</p>
+        </div>
+        <div class="skill-section">
+          <h4 class="skill-title">技术标签</h4>
+          <div class="skill-tags">
+            <span class="skill-tag tag-solid" data-desc="SolidWorks是一款专业的三维CAD设计软件，用于机械设计、产品开发和工程分析。熟练掌握零件建模、装配设计、工程图制作和运动仿真。">SolidWorks</span>
+            <span class="skill-tag tag-gradient" data-desc="UG/NX是西门子公司开发的高端CAD/CAM/CAE一体化软件，支持产品设计、模具设计、数控加工和仿真分析。">UG/NX</span>
+            <span class="skill-tag tag-solid" data-desc="PLC编程是工业自动化控制的核心技术，熟练使用西门子TIA Portal进行程序开发，包括梯形图、功能块和结构化文本编程。">PLC编程</span>
+            <span class="skill-tag tag-gradient" data-desc="数字孪生技术是将物理实体与虚拟模型进行实时映射的技术，用于模拟、分析和优化生产过程。">数字孪生</span>
+            <span class="skill-tag tag-solid" data-desc="电气控制技术包括电路设计、继电器控制、变频器应用、伺服驱动和工业通信等方面的知识与实践能力。">电气控制</span>
+            <span class="skill-tag tag-gradient" data-desc="工业机器人操作与编程，包括ABB、FANUC等主流品牌机器人的示教编程和离线编程。">工业机器人</span>
+            <span class="skill-tag tag-solid" data-desc="CAD制图包括二维工程图绘制、技术标注、公差配合和标准件库应用，熟悉GB和ISO制图标准。">CAD制图</span>
+            <span class="skill-tag tag-gradient" data-desc="运动控制技术涉及伺服系统、步进电机、运动控制器和轨迹规划，用于实现高精度定位和复杂运动轨迹。">运动控制</span>
+            <span class="skill-tag tag-solid" data-desc="PROFINET是工业以太网通信协议，用于实现PLC与现场设备之间的高速数据交换和实时控制。">PROFINET</span>
+            <span class="skill-tag tag-gradient" data-desc="TIA Portal是西门子全集成自动化软件平台，集成了PLC、HMI、运动控制和过程控制的开发环境。">TIA Portal</span>
+          </div>
+          <div class="tag-description-box" id="tag-desc-box">
+            <div class="tag-desc-header">
+              <span class="tag-desc-title" id="tag-desc-title">点击标签查看详情</span>
+              <button class="tag-desc-close" id="tag-desc-close">&times;</button>
+            </div>
+            <p class="tag-desc-content" id="tag-desc-content"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="content-section" id="hobbies">
+      <div class="section-header">
+        <h2 class="section-title">兴趣爱好</h2>
+      </div>
+      <div class="section-body">
+        <div class="hobby-list">
+          <span class="hobby-item">&#128992; 骑行</span>
+          <span class="hobby-item">&#127934; 羽毛球</span>
+          <span class="hobby-item">&#127919; 钓鱼</span>
+          <span class="hobby-item">&#128247; 摄影</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div id="image-modal" class="image-modal">
+  <div class="modal-overlay" onclick="closeModal()"></div>
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal()">&times;</button>
+    <button class="modal-prev" onclick="navigateAward(-1)">&#10094;</button>
+    <button class="modal-next" onclick="navigateAward(1)">&#10095;</button>
+    <div class="modal-header">
+      <h3 id="modal-title">奖状预览</h3>
+    </div>
+    <div class="modal-body">
+      <img id="modal-image" src="" alt="奖状图片">
+    </div>
+    <div class="modal-footer">
+      <span class="modal-nav-info" id="modal-nav-info">1 / 8</span>
+      <button class="modal-btn" onclick="closeModal()">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
